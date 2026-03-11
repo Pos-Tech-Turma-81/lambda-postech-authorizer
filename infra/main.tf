@@ -1,6 +1,6 @@
 terraform {
   backend "s3" {
-    bucket         = "my-terraform-state-turma-8881"    # seu bucket
+    bucket         = "terraform-gateway-turma-199"    # seu bucket
     key            = "infra-lambda-authorizer.tfstate"     # caminho do state no S3
     region         = "us-east-1"             # região do bucket
   }
