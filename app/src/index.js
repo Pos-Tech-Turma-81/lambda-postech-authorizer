@@ -1,7 +1,7 @@
 const jwt = require('jsonwebtoken');
 const jwksClient = require('jwks-rsa');
 
-const COGNITO_USER_POOL_ID = "us-east-1_unZWrpzVR";
+const COGNITO_USER_POOL_ID = "us-east-1_GVuePlvOJ";
 const COGNITO_REGION = "us-east-1";
 
 const client = jwksClient({
